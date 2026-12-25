@@ -16,5 +16,9 @@
     "prettier": "^3.2.5",
     "prettier-plugin-go-template": "^0.0.15",
     "tailwindcss": "^3.4.3"
+  },
+  "overrides": {
+    "katex": "^0.18.2",
+    "minimatch@9": "^11.0.8"
   }
 }
